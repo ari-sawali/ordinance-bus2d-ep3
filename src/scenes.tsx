@@ -2,7 +2,7 @@
 import React from 'react';
 import {useCurrentFrame, interpolate, Easing, random} from 'remotion';
 import cues from './cues.json';
-import {Stick, SeatedKid} from './stick2d';
+import {Round as Stick, SeatedRound as SeatedKid} from './round2d';
 
 export const FPS = 30;
 export const clampO = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
@@ -88,30 +88,39 @@ export const S1BusExterior: React.FC = () => {
       {/* bus */}
       <g transform={`translate(${arrive},${bobY})`}>
         <ellipse cx={540} cy={1470} rx={480} ry={30} fill="#17142A" opacity={0.55} />
-        <rect x={90} y={950} width={900} height={470} rx={38} fill="#D9932E" stroke="#20222B" strokeWidth={7} />
+        <rect x={90} y={950} width={900} height={470} rx={38} fill="#D9932E" stroke="#4A3428" strokeWidth={7} />
         <rect x={90} y={1130} width={900} height={26} fill="#B97722" />
-        <text x={540} y={1010} textAnchor="middle" fontFamily="Pop" fontWeight={600} fontSize={37} fill="#20222B" letterSpacing={6}>SCHOOL BUS</text>
+        <text x={540} y={1010} textAnchor="middle" fontFamily="Pop" fontWeight={600} fontSize={37} fill="#4A3428" letterSpacing={6}>SCHOOL BUS</text>
         {[0, 1, 2, 3, 4].map((i) => (
           <g key={i}>
-            <rect x={128 + i * 118} y={1035} width={96} height={140} rx={10} fill="#BFE3EA" opacity={0.88} stroke="#20222B" strokeWidth={5} />
-            {(i === 1 || i === 3) && <circle cx={176 + i * 118} cy={1135} r={27} fill="#2A2440" />}
-            {(i === 1 || i === 3) && <path d={`M ${149 + i * 118} 1175 L ${203 + i * 118} 1175 L ${203 + i * 118} 1195 L ${149 + i * 118} 1195 Z`} fill="#2A2440" />}
+            <rect x={128 + i * 118} y={1035} width={96} height={140} rx={10} fill="#BFE3EA" opacity={0.88} stroke="#4A3428" strokeWidth={5} />
+            {(i === 1 || i === 3) && (
+              <g>
+                <path d={`M ${146 + i * 118} 1175 L ${146 + i * 118} 1154 Q ${176 + i * 118} 1140 ${206 + i * 118} 1154 L ${206 + i * 118} 1175 Z`} fill={i === 1 ? '#3FA7D6' : '#E2603C'} />
+                <circle cx={176 + i * 118} cy={1122} r={26} fill="#FFFBF1" stroke="#4A3428" strokeWidth={4} />
+                <circle cx={167 + i * 118} cy={1120} r={2.6} fill="#3A2A22" />
+                <circle cx={185 + i * 118} cy={1120} r={2.6} fill="#3A2A22" />
+                <path d={`M ${170 + i * 118} 1131 Q ${176 + i * 118} 1135 ${182 + i * 118} 1131`} stroke="#3A2A22" strokeWidth={2.6} fill="none" strokeLinecap="round" />
+              </g>
+            )}
           </g>
         ))}
         {/* jendela sopir + Gus */}
-        <rect x={742} y={1035} width={130} height={140} rx={10} fill="#BFE3EA" opacity={0.92} stroke="#20222B" strokeWidth={5} />
-        <circle cx={800} cy={1128} r={30} fill="#23232E" />
-        <path d="M 768 1112 L 832 1112 L 826 1086 L 774 1086 Z" fill="#2E3D59" />
-        <path d="M 824 1114 L 862 1120 L 824 1128 Z" fill="#2E3D59" />
-        <path d="M 838 1175 A 40 40 0 0 1 838 1095" stroke="#23232E" strokeWidth={8} fill="none" />
+        <rect x={742} y={1035} width={130} height={140} rx={10} fill="#BFE3EA" opacity={0.92} stroke="#4A3428" strokeWidth={5} />
+        <circle cx={800} cy={1122} r={31} fill="#FFFBF1" stroke="#4A3428" strokeWidth={4} />
+        <path d="M 770 1108 A 31 31 0 0 1 830 1108 Z" fill="#2E3D59" />
+        <ellipse cx={838} cy={1111} rx={17} ry={4.5} fill="#24304A" />
+        <circle cx={812} cy={1120} r={3} fill="#3A2A22" />
+        <path d="M 806 1136 Q 812 1140 818 1136" stroke="#3A2A22" strokeWidth={2.6} fill="none" strokeLinecap="round" />
+        <path d="M 838 1175 A 40 40 0 0 1 838 1095" stroke="#4A3428" strokeWidth={8} fill="none" />
         {/* pintu */}
-        <rect x={620} y={1060} width={86} height={360} rx={8} fill="#C9821F" stroke="#20222B" strokeWidth={5} />
-        <line x1={663} y1={1060} x2={663} y2={1420} stroke="#20222B" strokeWidth={4} />
-        <rect x={634} y={1085} width={58} height={120} fill="#BFE3EA" opacity={0.8} stroke="#20222B" strokeWidth={4} />
+        <rect x={620} y={1060} width={86} height={360} rx={8} fill="#C9821F" stroke="#4A3428" strokeWidth={5} />
+        <line x1={663} y1={1060} x2={663} y2={1420} stroke="#4A3428" strokeWidth={4} />
+        <rect x={634} y={1085} width={58} height={120} fill="#BFE3EA" opacity={0.8} stroke="#4A3428" strokeWidth={4} />
         {/* roda + lampu */}
-        <circle cx={245} cy={1422} r={63} fill="#17181F" stroke="#20222B" strokeWidth={5} />
+        <circle cx={245} cy={1422} r={63} fill="#17181F" stroke="#4A3428" strokeWidth={5} />
         <circle cx={245} cy={1422} r={25} fill="#8A8F98" />
-        <circle cx={815} cy={1422} r={63} fill="#17181F" stroke="#20222B" strokeWidth={5} />
+        <circle cx={815} cy={1422} r={63} fill="#17181F" stroke="#4A3428" strokeWidth={5} />
         <circle cx={815} cy={1422} r={25} fill="#8A8F98" />
         <circle cx={972} cy={1305} r={17} fill="#FFE9A8" />
         <polygon points="985,1292 1480,1235 1480,1400 985,1320" fill="#FFE9A8" opacity={0.20} />
@@ -126,7 +135,7 @@ const KIDS = [
   {accent: '#3FA7D6', acc: 'cap' as const, face: 'neutral' as const},
   {accent: '#E2603C', acc: 'bow' as const, face: 'happy' as const},
   {accent: '#6E8F63', acc: 'tuft' as const, face: 'neutral' as const},
-  {accent: '#C9A227', acc: 'tuft' as const, face: 'solemn' as const},
+  {accent: '#C9A227', acc: 'bun' as const, face: 'solemn' as const},
 ];
 export const S2BusInterior: React.FC = () => {
   const f = useCurrentFrame();
@@ -221,22 +230,22 @@ export const S3LastStop: React.FC = () => {
       {/* bus (diam, pintu depan kanan) */}
       <g>
         <ellipse cx={640} cy={1520} rx={430} ry={26} fill="#17142A" opacity={0.55} />
-        <rect x={180} y={1010} width={820} height={420} rx={34} fill="#C9821F" stroke="#20222B" strokeWidth={7} />
+        <rect x={180} y={1010} width={820} height={420} rx={34} fill="#C9821F" stroke="#4A3428" strokeWidth={7} />
         <rect x={180} y={1170} width={820} height={24} fill="#A5661A" />
         {[0, 1, 2, 3].map((i) => (
-          <rect key={i} x={214 + i * 112} y={1080} width={90} height={128} rx={9} fill="#9FB8C4" opacity={0.75} stroke="#20222B" strokeWidth={5} />
+          <rect key={i} x={214 + i * 112} y={1080} width={90} height={128} rx={9} fill="#9FB8C4" opacity={0.75} stroke="#4A3428" strokeWidth={5} />
         ))}
-        <rect x={672} y={1080} width={110} height={128} rx={9} fill="#9FB8C4" opacity={0.8} stroke="#20222B" strokeWidth={5} />
+        <rect x={672} y={1080} width={110} height={128} rx={9} fill="#9FB8C4" opacity={0.8} stroke="#4A3428" strokeWidth={5} />
         <circle cx={716} cy={1155} r={24} fill="#23232E" />
         {/* pintu: panel geser + cahaya interior */}
         <rect x={806} y={1105} width={88} height={325} fill="#FFC93C" opacity={0.28 + doorOpen * 0.6} />
         <g transform={`translate(${doorOpen * 52},0)`}>
-          <rect x={806} y={1105} width={84} height={325} rx={7} fill="#B97722" stroke="#20222B" strokeWidth={5} />
-          <rect x={820} y={1125} width={56} height={105} fill="#9FB8C4" opacity={0.75} stroke="#20222B" strokeWidth={4} />
+          <rect x={806} y={1105} width={84} height={325} rx={7} fill="#B97722" stroke="#4A3428" strokeWidth={5} />
+          <rect x={820} y={1125} width={56} height={105} fill="#9FB8C4" opacity={0.75} stroke="#4A3428" strokeWidth={4} />
         </g>
-        <circle cx={330} cy={1432} r={56} fill="#17181F" stroke="#20222B" strokeWidth={5} />
+        <circle cx={330} cy={1432} r={56} fill="#17181F" stroke="#4A3428" strokeWidth={5} />
         <circle cx={330} cy={1432} r={22} fill="#8A8F98" />
-        <circle cx={880} cy={1432} r={56} fill="#17181F" stroke="#20222B" strokeWidth={5} />
+        <circle cx={880} cy={1432} r={56} fill="#17181F" stroke="#4A3428" strokeWidth={5} />
         <circle cx={880} cy={1432} r={22} fill="#8A8F98" />
         <circle cx={982} cy={1330} r={15} fill="#FFE9A8" />
       </g>
@@ -314,22 +323,22 @@ export const S4Counting: React.FC = () => {
       <rect x={-400} y={1330} width={1880} height={200} fill="#3B3550" />
       {/* bus parsial (depan) dengan pintu terbuka */}
       <g>
-        <rect x={430} y={960} width={760} height={440} rx={34} fill="#D9932E" stroke="#20222B" strokeWidth={7} />
+        <rect x={430} y={960} width={760} height={440} rx={34} fill="#D9932E" stroke="#4A3428" strokeWidth={7} />
         <rect x={430} y={1150} width={760} height={24} fill="#B97722" />
-        <rect x={880} y={1015} width={150} height={140} rx={10} fill="#BFE3EA" opacity={0.9} stroke="#20222B" strokeWidth={5} />
+        <rect x={880} y={1015} width={150} height={140} rx={10} fill="#BFE3EA" opacity={0.9} stroke="#4A3428" strokeWidth={5} />
         <circle cx={950} cy={1108} r={28} fill="#23232E" />
         <rect x={452} y={1050} width={96} height={350} fill="#FFC93C" opacity={0.30} />
         <g transform="translate(52,0)">
-          <rect x={452} y={1050} width={92} height={350} rx={7} fill="#B97722" stroke="#20222B" strokeWidth={5} />
-          <rect x={466} y={1070} width={60} height={110} fill="#BFE3EA" opacity={0.8} stroke="#20222B" strokeWidth={4} />
+          <rect x={452} y={1050} width={92} height={350} rx={7} fill="#B97722" stroke="#4A3428" strokeWidth={5} />
+          <rect x={466} y={1070} width={60} height={110} fill="#BFE3EA" opacity={0.8} stroke="#4A3428" strokeWidth={4} />
         </g>
-        <circle cx={1010} cy={1402} r={58} fill="#17181F" stroke="#20222B" strokeWidth={5} />
+        <circle cx={1010} cy={1402} r={58} fill="#17181F" stroke="#4A3428" strokeWidth={5} />
         <circle cx={1010} cy={1402} r={23} fill="#8A8F98" />
         <rect x={430} y={960} width={760} height={440} rx={34} fill="#2E2A4F" opacity={evening * 0.30} />
       </g>
       {/* Gus + papan tally */}
       <g transform={`translate(0,${idleBob(f, 2)})`}>
-        <Stick x={320} y={1470} h={430} color="#23232E" accent="#2E3D59" accessory="driver" face={gusFace} armPose="tally" />
+        <Stick x={320} y={1470} h={430} color="#23232E" accent="#2E3D59" shirt="#41618F" accessory="driver" face={gusFace} armPose="tally" />
       </g>
       <g transform={`translate(448,${1312 + Math.sin(f * 2.4) * 2}) rotate(${scratch * 20})`}>
         <rect x={-14} y={-58} width={86} height={112} rx={8} fill="#E8E4D8" stroke="#23232E" strokeWidth={5} />

@@ -62,7 +62,7 @@ const KineticWords: React.FC<{text: string; frame: number; delay?: number; size:
   </div>
 );
 
-const OUTLINE = '3px 3px 0 #101018, -3px 3px 0 #101018, 3px -3px 0 #101018, -3px -3px 0 #101018, 0 6px 0 #101018, 0 -3px 0 #101018, 3px 0 0 #101018, -3px 0 0 #101018';
+const OUTLINE = '3px 3px 0 #1E120B, -3px 3px 0 #1E120B, 3px -3px 0 #1E120B, -3px -3px 0 #1E120B, 0 6px 0 #1E120B, 0 -3px 0 #1E120B, 3px 0 0 #1E120B, -3px 0 0 #1E120B';
 
 const Title: React.FC = () => {
   const f = useCurrentFrame();

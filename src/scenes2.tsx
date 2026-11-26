@@ -2,7 +2,7 @@
 import React from 'react';
 import {useCurrentFrame, interpolate, Easing, random} from 'remotion';
 import cues from './cues.json';
-import {Stick, StickFront} from './stick2d';
+import {Round as Stick, RoundFront as StickFront} from './round2d';
 import {Sky, GrassTufts, CornStalk, lin, evL, clampO} from './scenes';
 
 // ---------------- SHOT 5: mengikuti lewat ladang jagung ----------------
@@ -35,7 +35,7 @@ export const S5Cornfield: React.FC = () => {
       <ellipse cx={jimX} cy={1400} rx={200} ry={260} fill="#8A7AB8" opacity={0.10} />
       <Stick x={extraX} y={1565} h={325} accessory="black" walk={walking ? f * 0.30 : undefined} />
       <g transform={`translate(${jimX},1565) scale(1,0.94) translate(${-jimX},-1565)`}>
-        <Stick x={jimX} y={1565} h={292} color="#62627E" accent="#C8372D" accessory="cap" face="scared" lean={7} walk={walking ? f * 0.30 + 0.4 : undefined} bob={Math.sin(f * 0.13) * 1.6} />
+        <Stick x={jimX} y={1565} h={292} color="#62627E" accent="#C8372D" shirt="#F2B33D" accessory="cap" face="scared" lean={7} walk={walking ? f * 0.30 + 0.4 : undefined} bob={Math.sin(f * 0.13) * 1.6} />
       </g>
       {/* jagung foreground raksasa lewat (parallax) */}
       <g transform={`translate(${fgOff},0)`}>
@@ -61,7 +61,7 @@ export const S6DoorField: React.FC = () => {
       <Sky bands={['#2C2148', '#4A3058', '#6E4460']} bottom={1160} />
       <rect x={-400} y={1120} width={1880} height={1200} fill="#2A1E44" />
       {/* Jimmy mengintip dari balik pagar (digambar sebelum pagar) */}
-      <Stick x={168} y={1352} h={330} color="#45455E" accent="#C8372D" accessory="cap" face="worried" bob={Math.sin(f * 0.1) * 1.5} />
+      <Stick x={168} y={1352} h={330} color="#45455E" accent="#C8372D" shirt="#F2B33D" accessory="cap" face="worried" bob={Math.sin(f * 0.1) * 1.5} />
       {/* pintu + kusen */}
       <g>
         <ellipse cx={872} cy={1512} rx={150} ry={20} fill="#170F2A" opacity={0.6} />
@@ -91,8 +91,8 @@ export const S6DoorField: React.FC = () => {
         if (x > 590 && x < 750) return null;
         return <rect key={i} x={x} y={1150} width={17} height={205} fill="#17122B" />;
       })}
-      <line x1={-40} y1={1198} x2={1120} y2={1198} stroke="#100C1E" strokeWidth={5} />
-      <line x1={-40} y1={1272} x2={1120} y2={1272} stroke="#100C1E" strokeWidth={5} />
+      <line x1={-40} y1={1230} x2={1120} y2={1230} stroke="#100C1E" strokeWidth={5} />
+      <line x1={-40} y1={1300} x2={1120} y2={1300} stroke="#100C1E" strokeWidth={5} />
       <GrassTufts y={1700} col="#201638" seed="s6g" n={15} sway={f} />
       <GrassTufts y={1870} col="#1A1230" seed="s6g2" n={13} sway={f + 9} />
     </svg>
@@ -158,10 +158,10 @@ export const S7DoorClose: React.FC = () => {
       })}
       {/* Extra Kid dari belakang: kepala + bahu + lengan mengetuk */}
       <g>
-        <path d="M 120 1920 L 120 1740 Q 300 1620 470 1740 L 470 1920 Z" fill="#0B0B0E" />
-        <circle cx={295} cy={1565} r={92} fill="#0B0B0E" />
-        <path d={`M 400 1700 Q ${(400 + handX) / 2 + 30} ${(1700 + handY) / 2 - 60} ${handX} ${handY}`} stroke="#0B0B0E" strokeWidth={30} fill="none" strokeLinecap="round" />
-        <circle cx={handX} cy={handY} r={17} fill="#0B0B0E" />
+        <path d="M 120 1920 L 120 1740 Q 300 1620 470 1740 L 470 1920 Z" fill="#35353C" />
+        <circle cx={295} cy={1565} r={98} fill="#E4E5E7" stroke="#55565C" strokeWidth={5} />
+        <path d={`M 400 1700 Q ${(400 + handX) / 2 + 30} ${(1700 + handY) / 2 - 60} ${handX} ${handY}`} stroke="#35353C" strokeWidth={46} fill="none" strokeLinecap="round" />
+        <circle cx={handX} cy={handY} r={26} fill="#E4E5E7" />
       </g>
       {/* kabut tipis merayap dari bawah pintu setelah balasan kedua */}
       {f > backs[1] && (
@@ -192,7 +192,7 @@ export const S8TurnReveal: React.FC = () => {
       {/* Jimmy tampak depan, mundur ketakutan */}
       {jimIn > 0 && (
         <g opacity={jimIn}>
-          <StickFront x={272 - jimIn * 42} y={1575} h={305} color="#7A7A96" accent="#C8372D" accessory="cap" face="scared" sweat tilt={-3} />
+          <StickFront x={272 - jimIn * 42} y={1575} h={305} color="#7A7A96" accent="#C8372D" shirt="#F2B33D" accessory="cap" face="scared" sweat tilt={-3} />
         </g>
       )}
       {/* Extra Kid: profil -> berbalik -> tampak depan tanpa wajah */}
@@ -247,7 +247,7 @@ export const S9FinalRoad: React.FC = () => {
       <rect x={182} y={1062} width={122} height={96} rx={12} fill="#2A3A5C" stroke="#0D1322" strokeWidth={5} />
       <text x={243} y={1104} textAnchor="middle" fontFamily="Pop" fontWeight={600} fontSize={30} fill="#E8E4D8">BUS</text>
       <text x={243} y={1138} textAnchor="middle" fontFamily="Pop" fontWeight={600} fontSize={30} fill="#E8E4D8">STOP</text>
-      <Stick x={330} y={1495} h={305} color="#E8E4D8" accent="#C8372D" accessory="cap" face="solemn" bob={Math.sin(f * 0.1) * 1.8} />
+      <Stick x={330} y={1495} h={305} color="#E8E4D8" accent="#C8372D" shirt="#F2B33D" accessory="cap" face="solemn" bob={Math.sin(f * 0.1) * 1.8} />
       <GrassTufts y={1860} col="#0D1322" seed="s9g" n={14} sway={f} />
     </svg>
   );
