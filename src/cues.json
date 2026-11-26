@@ -1,0 +1,862 @@
+{
+ "dur": 42.508,
+ "fps": 30,
+ "segs": [
+  {
+   "i": 1,
+   "start": 0.25,
+   "dur": 3.808,
+   "text": "In this town, the school bus drops off one extra kid every Friday."
+  },
+  {
+   "i": 2,
+   "start": 4.478,
+   "dur": 1.533,
+   "text": "Nobody knows who he is."
+  },
+  {
+   "i": 3,
+   "start": 6.431,
+   "dur": 4.412,
+   "text": "He gets off at the last stop, where no houses are, and walks into the cornfield."
+  },
+  {
+   "i": 4,
+   "start": 11.262,
+   "dur": 1.858,
+   "text": "The driver counted wrong once."
+  },
+  {
+   "i": 5,
+   "start": 13.54,
+   "dur": 3.204,
+   "text": "Twenty-three kids got on that morning. Twenty-four got off."
+  },
+  {
+   "i": 6,
+   "start": 17.164,
+   "dur": 1.997,
+   "text": "So last Friday, I followed him."
+  },
+  {
+   "i": 7,
+   "start": 19.581,
+   "dur": 4.087,
+   "text": "He walked past the last fence, to a small wooden door standing alone in the field."
+  },
+  {
+   "i": 8,
+   "start": 24.088,
+   "dur": 1.811,
+   "text": "No building. Just a door."
+  },
+  {
+   "i": 9,
+   "start": 26.319,
+   "dur": 1.486,
+   "text": "He knocked three times."
+  },
+  {
+   "i": 10,
+   "start": 28.225,
+   "dur": 2.229,
+   "text": "Something knocked back. Twice."
+  },
+  {
+   "i": 11,
+   "start": 30.874,
+   "dur": 2.926,
+   "text": "Then he turned around, looked straight at me, and said:"
+  },
+  {
+   "i": 12,
+   "start": 34.22,
+   "dur": 2.415,
+   "text": "You're early. Your Friday is next week."
+  },
+  {
+   "i": 13,
+   "start": 37.055,
+   "dur": 1.672,
+   "text": "The bus comes in ten minutes."
+  },
+  {
+   "i": 14,
+   "start": 39.147,
+   "dur": 1.161,
+   "text": "Should I get on it?"
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "start": 0.0,
+   "end": 4.478,
+   "segs": [
+    1
+   ]
+  },
+  {
+   "id": 2,
+   "start": 4.478,
+   "end": 6.431,
+   "segs": [
+    2
+   ]
+  },
+  {
+   "id": 3,
+   "start": 6.431,
+   "end": 11.262,
+   "segs": [
+    3
+   ]
+  },
+  {
+   "id": 4,
+   "start": 11.262,
+   "end": 17.164,
+   "segs": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": 5,
+   "start": 17.164,
+   "end": 19.581,
+   "segs": [
+    6
+   ]
+  },
+  {
+   "id": 6,
+   "start": 19.581,
+   "end": 26.319,
+   "segs": [
+    7,
+    8
+   ]
+  },
+  {
+   "id": 7,
+   "start": 26.319,
+   "end": 30.874,
+   "segs": [
+    9,
+    10
+   ]
+  },
+  {
+   "id": 8,
+   "start": 30.874,
+   "end": 37.055,
+   "segs": [
+    11,
+    12
+   ]
+  },
+  {
+   "id": 9,
+   "start": 37.055,
+   "end": 42.508,
+   "segs": [
+    13,
+    14
+   ]
+  }
+ ],
+ "ev": {
+  "title": 0.0,
+  "door_open": 7.331,
+  "walk3": [
+   7.881,
+   10.443
+  ],
+  "board": [
+   13.79,
+   15.206
+  ],
+  "off": [
+   15.398,
+   16.648
+  ],
+  "walk5": [
+   17.464,
+   18.961
+  ],
+  "walk6": [
+   19.981,
+   23.368
+  ],
+  "knocks": [
+   26.869,
+   27.469,
+   28.069
+  ],
+  "backs": [
+   28.975,
+   29.775
+  ],
+  "turn_at": 32.337,
+  "line_at": 34.22,
+  "lights_at": 37.255,
+  "endcard_at": 40.458,
+  "black_at": 41.958
+ },
+ "amb": [
+  {
+   "t0": 0.0,
+   "t1": 11.262,
+   "type": "engine",
+   "gain": 0.16
+  },
+  {
+   "t0": 11.262,
+   "t1": 17.164,
+   "type": "engine",
+   "gain": 0.13
+  },
+  {
+   "t0": 17.164,
+   "t1": 37.055,
+   "type": "wind",
+   "gain": 0.12
+  },
+  {
+   "t0": 37.055,
+   "t1": 42.508,
+   "type": "wind",
+   "gain": 0.07
+  },
+  {
+   "t0": 37.255,
+   "t1": 42.508,
+   "type": "engine_far",
+   "gain": 0.1
+  }
+ ],
+ "sfx": [
+  {
+   "t": 7.331,
+   "type": "hiss",
+   "gain": 0.7
+  },
+  {
+   "t": 13.44,
+   "type": "hiss",
+   "gain": 0.5
+  },
+  {
+   "t": 15.098,
+   "type": "hiss",
+   "gain": 0.5
+  },
+  {
+   "t": 7.881,
+   "type": "step",
+   "gain": 0.34,
+   "pan": -0.12
+  },
+  {
+   "t": 8.221,
+   "type": "step",
+   "gain": 0.28900000000000003,
+   "pan": 0.12
+  },
+  {
+   "t": 8.561,
+   "type": "step",
+   "gain": 0.34,
+   "pan": -0.12
+  },
+  {
+   "t": 8.901,
+   "type": "step",
+   "gain": 0.28900000000000003,
+   "pan": 0.12
+  },
+  {
+   "t": 9.241,
+   "type": "step",
+   "gain": 0.34,
+   "pan": -0.12
+  },
+  {
+   "t": 9.581,
+   "type": "step",
+   "gain": 0.28900000000000003,
+   "pan": 0.12
+  },
+  {
+   "t": 9.921,
+   "type": "step",
+   "gain": 0.34,
+   "pan": -0.12
+  },
+  {
+   "t": 10.261,
+   "type": "step",
+   "gain": 0.28900000000000003,
+   "pan": 0.12
+  },
+  {
+   "t": 17.464,
+   "type": "step",
+   "gain": 0.3,
+   "pan": -0.32
+  },
+  {
+   "t": 17.804,
+   "type": "step",
+   "gain": 0.255,
+   "pan": -0.08000000000000002
+  },
+  {
+   "t": 18.144,
+   "type": "step",
+   "gain": 0.3,
+   "pan": -0.32
+  },
+  {
+   "t": 18.484,
+   "type": "step",
+   "gain": 0.255,
+   "pan": -0.08000000000000002
+  },
+  {
+   "t": 18.824,
+   "type": "step",
+   "gain": 0.3,
+   "pan": -0.32
+  },
+  {
+   "t": 19.981,
+   "type": "step",
+   "gain": 0.32,
+   "pan": -0.12
+  },
+  {
+   "t": 20.321,
+   "type": "step",
+   "gain": 0.272,
+   "pan": 0.12
+  },
+  {
+   "t": 20.661,
+   "type": "step",
+   "gain": 0.32,
+   "pan": -0.12
+  },
+  {
+   "t": 21.001,
+   "type": "step",
+   "gain": 0.272,
+   "pan": 0.12
+  },
+  {
+   "t": 21.341,
+   "type": "step",
+   "gain": 0.32,
+   "pan": -0.12
+  },
+  {
+   "t": 21.681,
+   "type": "step",
+   "gain": 0.272,
+   "pan": 0.12
+  },
+  {
+   "t": 22.021,
+   "type": "step",
+   "gain": 0.32,
+   "pan": -0.12
+  },
+  {
+   "t": 22.361,
+   "type": "step",
+   "gain": 0.272,
+   "pan": 0.12
+  },
+  {
+   "t": 22.701,
+   "type": "step",
+   "gain": 0.32,
+   "pan": -0.12
+  },
+  {
+   "t": 23.041,
+   "type": "step",
+   "gain": 0.272,
+   "pan": 0.12
+  },
+  {
+   "t": 13.79,
+   "type": "tally",
+   "gain": 0.3
+  },
+  {
+   "t": 13.95,
+   "type": "tally",
+   "gain": 0.3
+  },
+  {
+   "t": 14.11,
+   "type": "tally",
+   "gain": 0.3
+  },
+  {
+   "t": 14.27,
+   "type": "tally",
+   "gain": 0.3
+  },
+  {
+   "t": 14.43,
+   "type": "tally",
+   "gain": 0.3
+  },
+  {
+   "t": 14.59,
+   "type": "tally",
+   "gain": 0.3
+  },
+  {
+   "t": 14.75,
+   "type": "tally",
+   "gain": 0.3
+  },
+  {
+   "t": 14.91,
+   "type": "tally",
+   "gain": 0.3
+  },
+  {
+   "t": 15.07,
+   "type": "tally",
+   "gain": 0.3
+  },
+  {
+   "t": 15.398,
+   "type": "tally",
+   "gain": 0.3
+  },
+  {
+   "t": 15.558,
+   "type": "tally",
+   "gain": 0.3
+  },
+  {
+   "t": 15.718,
+   "type": "tally",
+   "gain": 0.3
+  },
+  {
+   "t": 15.878,
+   "type": "tally",
+   "gain": 0.3
+  },
+  {
+   "t": 16.038,
+   "type": "tally",
+   "gain": 0.3
+  },
+  {
+   "t": 16.198,
+   "type": "tally",
+   "gain": 0.3
+  },
+  {
+   "t": 16.358,
+   "type": "tally",
+   "gain": 0.3
+  },
+  {
+   "t": 16.518,
+   "type": "tally",
+   "gain": 0.3
+  },
+  {
+   "t": 16.648,
+   "type": "sting",
+   "gain": 0.5
+  },
+  {
+   "t": 26.869,
+   "type": "knock",
+   "gain": 0.85
+  },
+  {
+   "t": 27.469,
+   "type": "knock",
+   "gain": 0.85
+  },
+  {
+   "t": 28.069,
+   "type": "knock",
+   "gain": 0.85
+  },
+  {
+   "t": 28.975,
+   "type": "knockback",
+   "gain": 0.9
+  },
+  {
+   "t": 29.775,
+   "type": "knockback",
+   "gain": 0.9
+  },
+  {
+   "t": 28.975,
+   "type": "sting",
+   "gain": 0.65
+  },
+  {
+   "t": 32.337,
+   "type": "sting",
+   "gain": 0.55
+  },
+  {
+   "t": 34.32,
+   "type": "tick",
+   "gain": 0.4
+  },
+  {
+   "t": 40.458,
+   "type": "bell",
+   "f": 880,
+   "gain": 0.35
+  },
+  {
+   "t": 41.958,
+   "type": "thud",
+   "gain": 0.5
+  },
+  {
+   "t": 4.318,
+   "type": "whoosh",
+   "d": 0.32,
+   "gain": 0.3
+  },
+  {
+   "t": 6.271,
+   "type": "whoosh",
+   "d": 0.32,
+   "gain": 0.3
+  },
+  {
+   "t": 11.102,
+   "type": "whoosh",
+   "d": 0.32,
+   "gain": 0.3
+  },
+  {
+   "t": 17.004,
+   "type": "whoosh",
+   "d": 0.32,
+   "gain": 0.3
+  },
+  {
+   "t": 19.421,
+   "type": "whoosh",
+   "d": 0.32,
+   "gain": 0.3
+  },
+  {
+   "t": 26.159,
+   "type": "whoosh",
+   "d": 0.32,
+   "gain": 0.3
+  },
+  {
+   "t": 30.714,
+   "type": "whoosh",
+   "d": 0.32,
+   "gain": 0.3
+  },
+  {
+   "t": 36.895,
+   "type": "whoosh",
+   "d": 0.32,
+   "gain": 0.3
+  }
+ ],
+ "chunks": [
+  {
+   "seg": 1,
+   "t0": 0.25,
+   "t1": 1.012,
+   "text": "In this town,"
+  },
+  {
+   "seg": 1,
+   "t0": 1.012,
+   "t1": 1.773,
+   "text": "the school bus"
+  },
+  {
+   "seg": 1,
+   "t0": 1.773,
+   "t1": 2.535,
+   "text": "drops off one"
+  },
+  {
+   "seg": 1,
+   "t0": 2.535,
+   "t1": 3.296,
+   "text": "extra kid every"
+  },
+  {
+   "seg": 1,
+   "t0": 3.296,
+   "t1": 4.058,
+   "text": "Friday."
+  },
+  {
+   "seg": 2,
+   "t0": 4.478,
+   "t1": 5.244,
+   "text": "Nobody knows who"
+  },
+  {
+   "seg": 2,
+   "t0": 5.244,
+   "t1": 6.011,
+   "text": "he is."
+  },
+  {
+   "seg": 3,
+   "t0": 6.431,
+   "t1": 7.166,
+   "text": "He gets off"
+  },
+  {
+   "seg": 3,
+   "t0": 7.166,
+   "t1": 7.902,
+   "text": "at the last"
+  },
+  {
+   "seg": 3,
+   "t0": 7.902,
+   "t1": 8.637,
+   "text": "stop, where no"
+  },
+  {
+   "seg": 3,
+   "t0": 8.637,
+   "t1": 9.372,
+   "text": "houses are, and"
+  },
+  {
+   "seg": 3,
+   "t0": 9.372,
+   "t1": 10.108,
+   "text": "walks into the"
+  },
+  {
+   "seg": 3,
+   "t0": 10.108,
+   "t1": 10.843,
+   "text": "cornfield."
+  },
+  {
+   "seg": 4,
+   "t0": 11.262,
+   "t1": 12.191,
+   "text": "The driver counted"
+  },
+  {
+   "seg": 4,
+   "t0": 12.191,
+   "t1": 13.12,
+   "text": "wrong once."
+  },
+  {
+   "seg": 5,
+   "t0": 13.54,
+   "t1": 14.608,
+   "text": "Twenty-three kids got"
+  },
+  {
+   "seg": 5,
+   "t0": 14.608,
+   "t1": 15.676,
+   "text": "on that morning."
+  },
+  {
+   "seg": 5,
+   "t0": 15.676,
+   "t1": 16.744,
+   "text": "Twenty-four got off."
+  },
+  {
+   "seg": 6,
+   "t0": 17.164,
+   "t1": 18.163,
+   "text": "So last Friday,"
+  },
+  {
+   "seg": 6,
+   "t0": 18.163,
+   "t1": 19.161,
+   "text": "I followed him."
+  },
+  {
+   "seg": 7,
+   "t0": 19.581,
+   "t1": 20.262,
+   "text": "He walked past"
+  },
+  {
+   "seg": 7,
+   "t0": 20.262,
+   "t1": 20.943,
+   "text": "the last fence,"
+  },
+  {
+   "seg": 7,
+   "t0": 20.943,
+   "t1": 21.624,
+   "text": "to a small"
+  },
+  {
+   "seg": 7,
+   "t0": 21.624,
+   "t1": 22.306,
+   "text": "wooden door standing"
+  },
+  {
+   "seg": 7,
+   "t0": 22.306,
+   "t1": 22.987,
+   "text": "alone in the"
+  },
+  {
+   "seg": 7,
+   "t0": 22.987,
+   "t1": 23.668,
+   "text": "field."
+  },
+  {
+   "seg": 8,
+   "t0": 24.088,
+   "t1": 24.994,
+   "text": "No building. Just"
+  },
+  {
+   "seg": 8,
+   "t0": 24.994,
+   "t1": 25.899,
+   "text": "a door."
+  },
+  {
+   "seg": 9,
+   "t0": 26.319,
+   "t1": 27.062,
+   "text": "He knocked three"
+  },
+  {
+   "seg": 9,
+   "t0": 27.062,
+   "t1": 27.805,
+   "text": "times."
+  },
+  {
+   "seg": 10,
+   "t0": 28.225,
+   "t1": 29.34,
+   "text": "Something knocked back."
+  },
+  {
+   "seg": 10,
+   "t0": 29.34,
+   "t1": 30.454,
+   "text": "Twice."
+  },
+  {
+   "seg": 11,
+   "t0": 30.874,
+   "t1": 31.605,
+   "text": "Then he turned"
+  },
+  {
+   "seg": 11,
+   "t0": 31.605,
+   "t1": 32.337,
+   "text": "around, looked straight"
+  },
+  {
+   "seg": 11,
+   "t0": 32.337,
+   "t1": 33.069,
+   "text": "at me, and"
+  },
+  {
+   "seg": 11,
+   "t0": 33.069,
+   "t1": 33.8,
+   "text": "said:"
+  },
+  {
+   "seg": 12,
+   "t0": 34.22,
+   "t1": 35.025,
+   "text": "You're early. Your"
+  },
+  {
+   "seg": 12,
+   "t0": 35.025,
+   "t1": 35.83,
+   "text": "Friday is next"
+  },
+  {
+   "seg": 12,
+   "t0": 35.83,
+   "t1": 36.635,
+   "text": "week."
+  },
+  {
+   "seg": 13,
+   "t0": 37.055,
+   "t1": 37.891,
+   "text": "The bus comes"
+  },
+  {
+   "seg": 13,
+   "t0": 37.891,
+   "t1": 38.727,
+   "text": "in ten minutes."
+  },
+  {
+   "seg": 14,
+   "t0": 39.147,
+   "t1": 39.727,
+   "text": "Should I get"
+  },
+  {
+   "seg": 14,
+   "t0": 39.727,
+   "t1": 40.308,
+   "text": "on it?"
+  }
+ ],
+ "music": {
+  "bpm": 56,
+  "bars": [
+   "Dm",
+   "Bb",
+   "Dm",
+   "A",
+   "Dm",
+   "Bb",
+   "Dm",
+   "A"
+  ],
+  "breaks": [],
+  "build": null,
+  "final": 41.108,
+  "arp_from": 0.0,
+  "hat_from": 1000000000,
+  "clap_from": 1000000000
+ }
+}

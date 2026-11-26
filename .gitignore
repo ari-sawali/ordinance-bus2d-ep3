@@ -1,0 +1,8 @@
+node_modules/
+qa/
+out/
+dl/
+vo_raw/
+vo/
+raw_mix.wav
+*.log
